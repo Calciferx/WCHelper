@@ -1,0 +1,6 @@
+.DS_Store
+build/
+*.ipa
+*.dylib
+*.deb
+vphone-guest-control/
